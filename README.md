@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0844-backspace-string-compare) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
