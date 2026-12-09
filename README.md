@@ -33,14 +33,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0234-palindrome-linked-list](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0234-palindrome-linked-list) |
+| [0844-backspace-string-compare](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0876-middle-of-the-linked-list) |
 ## Stack
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0234-palindrome-linked-list) |
+| [0844-backspace-string-compare](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0844-backspace-string-compare) |
 ## Array
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0150-evaluate-reverse-polish-notation) |
+## String
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0844-backspace-string-compare) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
