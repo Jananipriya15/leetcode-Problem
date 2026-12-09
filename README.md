@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0009-palindrome-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Recursion
 |  |
 | ------- |
@@ -36,5 +37,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0234-palindrome-linked-list) |
+## Array
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Jananipriya15/leetcode-Problem/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
